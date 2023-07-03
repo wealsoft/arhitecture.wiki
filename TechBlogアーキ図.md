@@ -1,5 +1,3 @@
-![](https://github.com/wealsoft/arhitecture/blob/main/authentication/mise_arch.drawio.png)
-
 # 目的
 
 - 社内での開発活動のため
